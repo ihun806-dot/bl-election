@@ -408,9 +408,11 @@
   .footer-contact a{color:var(--gold-light);font-weight:700;text-decoration:none}
   .footer-contact a:hover{text-decoration:underline}
   .phone-slot{
-    display:inline-block;padding:10px 14px;border:1px dashed rgba(243,227,181,.5);
-    border-radius:10px;color:var(--gold-light) !important;font-size:16px;font-weight:600;line-height:1.5;
+    display:inline-flex;flex-direction:column;gap:2px;padding:10px 14px;border:1px solid rgba(243,227,181,.55);
+    border-radius:10px;color:var(--gold-light) !important;font-size:17px;font-weight:700;line-height:1.5;
   }
+  .phone-slot a{color:var(--gold-light) !important;font-weight:800;letter-spacing:.01em}
+  .phone-slot .phone-hours{font-size:13px;font-weight:500;color:#C3CEDD}
   .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}
   .footer-disclaimer{margin:0;color:var(--gold-light);font-size:15px;line-height:1.6}
   .footer-copy{margin:0;color:#8FA2BE;font-size:14px}
@@ -922,8 +924,8 @@
       <div class="footer-col footer-contact">
         <h3>상담</h3>
         <p><a href="https://open.kakao.com/o/syr9kt0i" target="_blank" rel="noopener">오픈카카오톡 바로가기 →</a></p>
-        <!-- PHONE_SLOT : 유선번호 개통 후 아래 한 줄을 <a href="tel:번호">번호</a> 형태로 교체하면 바로 연결됩니다. 오픈카톡 링크는 그대로 유지 -->
-        <p class="phone-slot">유선 직통 상담 연결 준비 중 · 오픈카톡 우선</p>
+        <!-- PHONE_SLOT : 유선 직통 번호 -->
+        <p class="phone-slot"><a href="tel:0261050044">02-6105-0044</a><span class="phone-hours">평일 09:00 - 18:00</span></p>
         <!-- /PHONE_SLOT -->
         <p>내용 기준일 2026-12-23</p>
       </div>

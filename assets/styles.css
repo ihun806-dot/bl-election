@@ -120,44 +120,33 @@ button{font-family:inherit}
 .hero-bg::after{
   content:"";position:absolute;inset:0;
   background:
-    linear-gradient(90deg,rgba(17,17,17,.86) 0%,rgba(17,17,17,.72) 48%,rgba(17,17,17,.58) 100%),
+    linear-gradient(90deg,rgba(17,17,17,.88) 0%,rgba(17,17,17,.72) 44%,rgba(17,17,17,.44) 100%),
     linear-gradient(180deg,rgba(17,17,17,.34) 0%,rgba(17,17,17,.12) 40%,rgba(17,17,17,.62) 100%);
 }
 .hero-inner{position:relative;z-index:2;padding:84px 0 92px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
-.hero-eyebrow{margin:0 0 16px;font-size:14px;letter-spacing:.14em;color:var(--gold-light);font-weight:600}
+.hero-copy{max-width:880px}
+.hero-eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:0 0 18px;font-size:14px;letter-spacing:.14em;color:var(--gold-light);font-weight:600}
+.hero-eyebrow-sep{color:rgba(214,196,155,.55);letter-spacing:0}
+.hero-date{display:inline-flex;align-items:center;padding:5px 12px;border:1px solid rgba(184,155,94,.55);background:rgba(17,17,17,.55);color:#F2F0EB;font-size:13.5px;font-weight:600;letter-spacing:.06em;line-height:1.3}
 .hero-axis{display:flex;align-items:center;gap:14px;margin:0 0 20px;font-family:var(--serif);font-size:15px;letter-spacing:.28em;color:var(--gold);font-weight:600}
 .hero-axis::before{content:"";width:36px;height:1px;background:var(--gold);flex:0 0 36px}
 .hero h1{
   margin:0 0 24px;font-family:var(--serif);font-weight:600;
-  font-size:clamp(2.1rem,4.1vw,3.5rem);line-height:1.24;letter-spacing:-.025em;color:#fff;
+  font-size:clamp(2.1rem,4.4vw,3.75rem);line-height:1.22;letter-spacing:-.025em;color:#fff;
   text-shadow:0 2px 24px rgba(0,0,0,.35);
 }
-.hero-sub{margin:0 0 30px;max-width:560px;font-size:19px;line-height:1.8;color:#D6D1C7}
+.hero-sub{margin:0 0 30px;max-width:640px;font-size:19px;line-height:1.8;color:#D6D1C7}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:26px}
 .hero-kakao{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 8px;font-size:16.5px;font-weight:700;line-height:1.2;color:#D6D1C7;text-decoration:underline;text-underline-offset:4px;transition:color .2s var(--ease)}
 .hero-kakao svg{width:18px;height:18px;flex:0 0 18px;color:var(--gold-light)}
 .hero-kakao:hover{color:#fff}
 .hero-trust{
-  display:flex;gap:10px;align-items:center;margin:0;max-width:560px;
+  display:flex;gap:10px;align-items:center;margin:0;max-width:620px;
   padding:12px 16px;border-left:3px solid var(--gold);background:rgba(17,17,17,.5);
   font-size:16px;font-weight:700;line-height:1.55;color:#F2F0EB;
   text-wrap:balance;
 }
 .hero-trust svg{width:20px;height:20px;flex:0 0 20px;color:var(--gold-light)}
-
-/* Hero plaque (right) */
-.hero-plaque{
-  position:relative;background:#F2EFE8;color:var(--ink);
-  padding:32px 32px 26px;border-radius:2px;box-shadow:0 34px 80px rgba(0,0,0,.5);
-}
-.hero-plaque::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold) 0%,rgba(184,155,94,.18) 100%)}
-.plaque-ci{width:100%;max-width:330px;margin:2px auto 4px}
-.plaque-rule{height:1px;background:var(--line-light);margin:16px 0 16px}
-.plaque-date{margin:0 0 2px;font-family:var(--serif);font-size:34px;line-height:1.2;letter-spacing:-.01em;color:var(--ink)}
-.plaque-cap{margin:0;font-size:14.5px;letter-spacing:.04em;color:var(--muted-light)}
-.plaque-foot{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line-light);font-size:14.5px;line-height:1.6;color:var(--text-soft);font-weight:700}
-.plaque-foot span{display:block;font-weight:400;color:var(--muted-light);font-size:13.5px;margin-top:2px}
 
 /* Sections ---------------------------------------------------------------- */
 .section{padding:var(--sec-y) 0;position:relative}
@@ -219,92 +208,19 @@ button{font-family:inherit}
 .trust-sub{margin:0 auto;max-width:640px;font-size:19px;line-height:1.75;color:#C9C4B9;text-wrap:balance}
 
 /* Samples (mockups) ------------------------------------------------------- */
-.sample-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
-.sample-card{display:flex;flex-direction:column;background:#18181A;border:1px solid rgba(242,240,235,.14);padding:26px 26px 24px}
+.sample-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.sample-card{display:flex;flex-direction:column;background:#18181A;border:1px solid rgba(242,240,235,.14);padding:18px 18px 20px}
 .sample-stage{
   position:relative;display:flex;align-items:center;justify-content:center;
-  min-height:430px;padding:52px 22px 30px;margin-bottom:22px;overflow:hidden;
-  background:
-    radial-gradient(420px 300px at 78% 12%,rgba(184,155,94,.2),transparent 64%),
-    linear-gradient(150deg,#1E1E21 0%,#121214 100%);
-  border:1px solid rgba(242,240,235,.08);
+  aspect-ratio:4/5;margin-bottom:18px;padding:10px;overflow:hidden;
+  background:var(--ivory);border:1px solid rgba(184,155,94,.45);
 }
-.sample-badge{
-  position:absolute;left:14px;top:14px;z-index:5;
-  display:inline-flex;align-items:center;padding:6px 10px;
-  background:rgba(17,17,17,.78);border:1px solid rgba(184,155,94,.65);
-  font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--gold-light);
-}
-.sample-name{margin:0 0 4px;font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.01em;color:#fff}
-.sample-desc{margin:0;font-size:15px;line-height:1.6;color:#A9A59C}
+.sample-img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center}
+.sample-name{margin:0 0 4px;font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:-.01em;color:#fff}
+.sample-desc{margin:0;font-size:13.5px;line-height:1.6;color:#A9A59C}
 .samples-note{margin:36px 0 0;padding:22px 26px;border-left:3px solid var(--gold);background:rgba(184,155,94,.1);font-size:16.5px;line-height:1.7;color:#D6D1C7}
 .samples-note strong{display:block;font-weight:700;color:#fff}
 .samples-note span{display:block;margin-top:4px;font-size:15px;color:#A9A59C}
-
-/* Mockup — 선거벽보 (portrait poster) */
-.mock-poster{
-  position:relative;width:min(232px,80%);aspect-ratio:2/2.9;
-  background:#F2EFE8;box-shadow:0 26px 50px rgba(0,0,0,.55);overflow:hidden;
-  border:1px solid rgba(17,17,17,.12);
-}
-.mock-poster .mp-photo{position:absolute;left:0;right:0;top:0;height:66%;overflow:hidden;background:#DCD5C8}
-.mock-poster .mp-photo img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
-.mock-poster .mp-bottom{position:absolute;left:0;right:0;bottom:0;height:34%;background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:12px 10px 14px}
-.mock-poster .mp-bottom::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold)}
-.mock-poster .mp-name{font-family:var(--serif);font-size:27px;font-weight:600;line-height:1.2;letter-spacing:.02em;color:#fff}
-.mock-poster .mp-name small{font-size:.5em;font-weight:400;color:var(--gold-light);letter-spacing:0;margin-left:2px}
-.mock-poster .mp-slogan{margin-top:8px;font-size:15px;font-weight:700;letter-spacing:.04em;color:var(--gold-light)}
-
-/* Mockup — 선거공보 (spread: cover + inside) */
-.mock-brochure{position:relative;width:100%;max-width:300px;height:250px}
-.mock-page{
-  position:absolute;top:50%;width:168px;aspect-ratio:2/2.9;background:#F2EFE8;
-  box-shadow:0 22px 44px rgba(0,0,0,.55);overflow:hidden;border:1px solid rgba(17,17,17,.12);
-}
-.mock-page.cover{left:50%;transform:translate(-94%,-50%) rotate(-3deg);z-index:2}
-.mock-page.inside{left:50%;transform:translate(2%,-50%) rotate(2.5deg);z-index:1}
-.mock-page .mc-photo{height:58%;overflow:hidden;background:#DCD5C8}
-.mock-page .mc-photo img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
-.mock-page .mc-txt{padding:9px 10px 0;text-align:center}
-.mock-page .mc-name{font-family:var(--serif);font-size:18px;font-weight:600;line-height:1.2;color:var(--ink)}
-.mock-page .mc-name small{font-size:.55em;font-weight:400;color:var(--muted-light);letter-spacing:0}
-.mock-page .mc-slogan{margin-top:4px;font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--gold-deep)}
-.mock-page .mi-head{padding:11px 11px 8px;background:var(--ink);color:#fff}
-.mock-page .mi-name{font-family:var(--serif);font-size:14px;font-weight:600;line-height:1.2}
-.mock-page .mi-name small{font-size:.62em;font-weight:400;color:var(--gold-light);letter-spacing:0}
-.mock-page .mi-slogan{margin-top:3px;font-size:10px;font-weight:700;color:var(--gold-light);letter-spacing:.03em}
-.mock-page .mi-body{padding:9px 11px 0;display:grid;gap:7px}
-.mock-page .mi-row{display:grid;grid-template-columns:22px minmax(0,1fr);gap:6px;align-items:center}
-.mock-page .mi-no{font-family:var(--serif);font-size:9px;letter-spacing:.04em;color:var(--gold-deep);font-weight:600}
-.mock-page .mi-bars{display:grid;gap:3px}
-.mock-page .mi-bars i{display:block;height:2.5px;background:rgba(17,17,17,.22);border-radius:1px}
-.mock-page .mi-bars i:first-child{width:86%;background:rgba(17,17,17,.5);height:4px}
-.mock-page .mi-bars i:last-child{width:64%}
-
-/* Mockup — 예비후보 명함 + 어깨띠 */
-.mock-set{position:relative;width:100%;max-width:320px;height:250px}
-.mock-card{
-  position:absolute;left:50%;top:46%;transform:translate(-50%,-50%) rotate(-2deg);z-index:2;
-  width:224px;aspect-ratio:90/52;background:var(--ink);color:#fff;
-  box-shadow:0 22px 44px rgba(0,0,0,.55);display:grid;grid-template-columns:78px minmax(0,1fr);
-  border:1px solid rgba(184,155,94,.4);overflow:hidden;
-}
-.mock-card::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--gold)}
-.mock-card .mk-photo{height:100%;overflow:hidden;background:#3A3A3C}
-.mock-card .mk-photo img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
-.mock-card .mk-info{display:flex;flex-direction:column;justify-content:center;padding:8px 9px;gap:2px}
-.mock-card .mk-role{font-size:8px;font-weight:700;letter-spacing:.1em;color:var(--gold-light)}
-.mock-card .mk-name{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.2;color:#fff}
-.mock-card .mk-name small{font-size:.5em;font-weight:400;color:var(--gold-light);letter-spacing:0}
-.mock-card .mk-slogan{margin-top:3px;font-size:10px;font-weight:700;color:#D6D1CB;letter-spacing:.02em}
-.mock-sash{
-  position:absolute;left:50%;top:76%;z-index:1;transform:translate(-50%,-50%) rotate(5deg) scale(1.05);
-  width:300px;height:46px;background:linear-gradient(180deg,#F8F6F2 0%,#EDE8DC 100%);
-  box-shadow:0 16px 32px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;gap:8px;
-  border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);
-}
-.mock-sash span{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.02em;color:var(--ink)}
-.mock-sash small{font-size:10px;color:var(--muted-light);letter-spacing:0}
 
 /* Quiz section ------------------------------------------------------------ */
 .quiz-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(32px,5vw,64px);align-items:center}
@@ -402,7 +318,7 @@ button{font-family:inherit}
 
 /* Footer ------------------------------------------------------------------ */
 .site-footer{background:var(--black);color:#BDB8AC;padding:70px 0 34px;border-top:1px solid rgba(184,155,94,.35)}
-.footer-top{display:grid;grid-template-columns:1.35fr .8fr .9fr 1.15fr;gap:42px;padding-bottom:44px;border-bottom:1px solid rgba(242,240,235,.12)}
+.footer-top{display:grid;grid-template-columns:1.2fr .72fr .86fr 1.55fr;gap:42px;padding-bottom:44px;border-bottom:1px solid rgba(242,240,235,.12)}
 .footer-brand-name{margin:0 0 2px;font-family:var(--serif);font-size:30px;letter-spacing:.08em;color:var(--gold-light);line-height:1.2}
 .footer-brand-kr{margin:0 0 16px;font-size:14px;letter-spacing:.18em;color:#8E8A80}
 .footer-brand p{margin:0;font-size:15px;line-height:1.7;color:#9A968C}
@@ -411,6 +327,10 @@ button{font-family:inherit}
 .footer-col a{font-size:15.5px;line-height:1.5;color:#CFCAC0}
 .footer-col a:hover{color:var(--gold-light);text-decoration:underline}
 .footer-contact p{margin:0 0 10px;font-size:15.5px;line-height:1.65;color:#CFCAC0}
+.footer-contact .footer-addr{white-space:nowrap}
+@media (max-width:1023px){
+  .footer-contact .footer-addr{white-space:normal}
+}
 .footer-contact a{color:var(--gold-light);font-weight:600}
 .footer-contact a:hover{text-decoration:underline}
 .footer-contact .kakao-cta{display:inline-flex;align-items:center;gap:8px;margin:8px 0 12px;padding:10px 14px;border:1px solid rgba(184,155,94,.55);color:var(--gold-light);font-size:15px;font-weight:700}
@@ -422,6 +342,17 @@ button{font-family:inherit}
 .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;padding-top:22px}
 .footer-disclaimer{margin:0;font-size:14.5px;line-height:1.6;color:var(--gold-light)}
 .footer-copy{margin:0;font-size:13.5px;color:#807C73}
+
+/* PC tel-copy toast ------------------------------------------------------- */
+.tel-toast{
+  position:fixed;left:50%;bottom:34px;z-index:400;transform:translate(-50%,16px);
+  display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);
+  padding:14px 22px;background:#111;color:#F2F0EB;border:1px solid rgba(184,155,94,.75);
+  box-shadow:0 18px 46px rgba(0,0,0,.55);font-size:16px;font-weight:700;line-height:1.45;letter-spacing:-.01em;
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;
+}
+.tel-toast.is-show{opacity:1;transform:translate(-50%,0)}
+.tel-toast svg{width:20px;height:20px;flex:0 0 20px;color:var(--gold-light)}
 
 /* Mobile quick bar -------------------------------------------------------- */
 .quickbar{
@@ -468,13 +399,12 @@ button{font-family:inherit}
   .util-right{display:none}
 }
 @media (max-width:1023px){
-  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-copy{max-width:none}
   .hero-inner{padding:64px 0 72px}
-  .hero-plaque{max-width:520px}
   .q-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .q-card.is-wide{grid-column:span 2}
   .svc-grid{grid-template-columns:1fr}
-  .sample-grid{grid-template-columns:1fr;max-width:520px;margin-inline:auto}
+  .sample-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   .quiz-wrap{grid-template-columns:1fr}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .footer-top{grid-template-columns:1fr 1fr;gap:34px}
@@ -495,6 +425,7 @@ button{font-family:inherit}
   .gnb-phone-mini{width:46px;height:46px}
   .hero-inner{padding:30px 0 28px}
   .hero-eyebrow{margin-bottom:10px}
+  .hero-eyebrow-sep{display:none}
   .hero h1{font-size:clamp(1.8rem,8.1vw,2.4rem);line-height:1.28;margin-bottom:16px}
   .hero-sub{font-size:17px;line-height:1.7;margin-bottom:20px}
   .hero-axis{font-size:13px;letter-spacing:.22em;margin-bottom:12px}
@@ -502,10 +433,9 @@ button{font-family:inherit}
   .hero-actions .btn{width:100%}
   .hero-kakao{justify-content:center}
   .hero-trust{font-size:15px;padding:10px 13px}
+  .hero-date{font-size:12.5px;padding:4px 10px}
   .quiz-result h3{font-size:19px}
   .quiz-card-line{font-size:17px}
-  .hero-plaque{padding:26px 22px 22px}
-  .plaque-date{font-size:29px}
   .q-grid{grid-template-columns:1fr}
   .q-card.is-wide{grid-column:span 1}
   .q-card{padding:26px 22px 24px}
@@ -514,11 +444,6 @@ button{font-family:inherit}
   .q-cta .btn{width:100%}
   .sec-title{font-size:clamp(1.7rem,7.2vw,2.2rem)}
   .sec-lead{font-size:17px}
-  .sample-stage{min-height:380px;padding:48px 14px 26px}
-  .mock-poster{width:min(210px,72%)}
-  .mock-page{width:142px}
-  .mock-card{width:200px;grid-template-columns:66px minmax(0,1fr)}
-  .mock-sash{width:270px;height:42px}
   .schedule-tl{display:block;margin-top:4px}
   .schedule-tl::before{left:5px;right:auto;top:4px;bottom:8px;width:1px;height:auto;background:linear-gradient(180deg,var(--gold) 0%,rgba(184,155,94,.25) 100%)}
   .tl-item{padding:0 0 28px 32px}
@@ -545,7 +470,6 @@ button{font-family:inherit}
 @media (max-width:420px){
   .util-links a{padding:0 6px}
   .hero h1{font-size:1.72rem}
-  .plaque-date{font-size:26px}
 }
 
 @media (prefers-reduced-motion:reduce){

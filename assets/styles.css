@@ -173,6 +173,7 @@ button{font-family:inherit}
 .q-card::before{content:"";position:absolute;left:-1px;top:-1px;width:52px;height:3px;background:var(--gold)}
 .q-card .mark{display:block;margin:0 0 16px;font-family:var(--serif);font-size:46px;line-height:.9;color:var(--gold)}
 .q-card p{margin:0;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.45;letter-spacing:-.015em;color:var(--ink)}
+.mob-br{display:none}
 .q-card.is-wide{grid-column:span 2;display:flex;flex-direction:column;justify-content:center;background:var(--ink);color:var(--ivory);border-color:var(--ink)}
 .q-card.is-wide::before{background:var(--gold)}
 .q-card.is-wide p{color:#fff}
@@ -466,6 +467,10 @@ button{font-family:inherit}
   .cta-actions{flex-direction:column;align-items:stretch}
   .cta-actions .btn{width:100%}
   .sample-grid{max-width:100%}
+}
+@media (max-width:640px){
+  .mob-br{display:inline}
+  .q-card p{word-break:keep-all;text-wrap:balance;font-size:19px;line-height:1.45}
 }
 @media (max-width:420px){
   .util-links a{padding:0 6px}
